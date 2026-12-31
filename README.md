@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**shital23-C/shital23-C** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Shital Chopade
 
-Here are some ideas to get you started:
+### Aspiring Java Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I'm currently learning Java, Spring Boot and React.
+
+💻 I am interested in Full Stack Development.
+
+🚀 I have worked on an Educational ERP project.
+
+🎯 My goal is to become a professional Java Developer.
+
+### 🛠️ Technical Skills
+
+- Java
+- Spring Boot
+- Hibernate
+- React
+- JavaScript
+- HTML & CSS
+- PostgreSQL
+- Git & GitHub
+
+### 📂 My Projects
+
+- Educational ERP Management System
+- React Learning Projects
+- Java Practice Programs
+
+### 📫 Connect with me
+
+- GitHub: https://github.com/shital23-C
